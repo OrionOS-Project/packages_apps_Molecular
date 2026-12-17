@@ -239,6 +239,11 @@ class NotificationsFragment : MolecularBaseFragment() {
     override fun getPreferenceScreenResId(): Int = R.xml.molecular_notifications
 }
 
+class DynamicBarFragment : MolecularBaseFragment() {
+    override fun getLogTag(): String = "MolecularDynamicBar"
+    override fun getPreferenceScreenResId(): Int = R.xml.molecular_dynamic_bar
+}
+
 class ButtonsFragment : MolecularBaseFragment() {
     override fun getLogTag(): String = "MolecularButtons"
     override fun getPreferenceScreenResId(): Int = R.xml.molecular_buttons

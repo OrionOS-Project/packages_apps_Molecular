@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-FileCopyrightText: 2026 The OrionOS Project
+     SPDX-License-Identifier: Apache-2.0
+-->
+<PreferenceScreen xmlns:android="http://schemas.android.com/apk/res/android"
+    android:title="@string/molecular_dynamic_bar_title">
+
+    <com.orion.support.preferences.SecureSettingMainSwitchPreference
+        android:key="ax_dynamic_bar_enabled"
+        android:title="@string/dynamic_bar_enable_title"
+        android:defaultValue="false" />
+
+    <PreferenceCategory
+        android:key="molecular_dynamic_bar_appearance_category"
+        android:title="@string/dynamic_bar_appearance_category_title">
+
+        <com.orion.support.preferences.SecureSettingSwitchPreference
+            android:key="ax_dynamic_bar_center_island"
+            android:title="@string/dynamic_bar_center_island_title"
+            android:summary="@string/dynamic_bar_center_island_summary"
+            android:defaultValue="false"
+            android:dependency="ax_dynamic_bar_enabled" />
+
+        <com.orion.support.preferences.SecureSettingIntListPreference
+            android:key="ax_dynamic_bar_card_style"
+            android:title="@string/dynamic_bar_card_style_title"
+            android:entries="@array/dynamic_bar_card_style_entries"
+            android:entryValues="@array/dynamic_bar_card_style_values"
+            android:defaultValue="0"
+            android:dependency="ax_dynamic_bar_enabled" />
+
+        <com.orion.support.preferences.SecureSettingSwitchPreference
+            android:key="ax_dynamic_bar_chip_morph"
+            android:title="@string/dynamic_bar_chip_morph_title"
+            android:summary="@string/dynamic_bar_chip_morph_summary"
+            android:defaultValue="true"
+            android:dependency="ax_dynamic_bar_enabled" />
+    </PreferenceCategory>
+
+    <PreferenceCategory
+        android:key="molecular_dynamic_bar_behavior_category"
+        android:title="@string/dynamic_bar_behavior_category_title">
+
+        <com.orion.support.preferences.SecureSettingSwitchPreference
+            android:key="ax_dynamic_bar_keyguard_enabled"
+            android:title="@string/dynamic_bar_keyguard_title"
+            android:summary="@string/dynamic_bar_keyguard_summary"
+            android:defaultValue="true"
+            android:dependency="ax_dynamic_bar_enabled" />
+
+        <com.orion.support.preferences.SecureSettingSwitchPreference
+            android:key="ax_dynamic_bar_compact_notifications"
+            android:title="@string/dynamic_bar_compact_notifications_title"
+            android:summary="@string/dynamic_bar_compact_notifications_summary"
+            android:defaultValue="false"
+            android:dependency="ax_dynamic_bar_enabled" />
+
+        <com.orion.support.preferences.SecureSettingSwitchPreference
+            android:key="ax_dynamic_bar_haptics"
+            android:title="@string/dynamic_bar_haptics_title"
+            android:summary="@string/dynamic_bar_haptics_summary"
+            android:defaultValue="true"
+            android:dependency="ax_dynamic_bar_enabled" />
+
+        <com.orion.support.preferences.SecureSettingSwitchPreference
+            android:key="ax_dynamic_bar_lyrics"
+            android:title="@string/dynamic_bar_lyrics_title"
+            android:summary="@string/dynamic_bar_lyrics_summary"
+            android:defaultValue="false"
+            android:dependency="ax_dynamic_bar_enabled" />
+    </PreferenceCategory>
+</PreferenceScreen>

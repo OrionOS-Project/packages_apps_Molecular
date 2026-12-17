@@ -98,6 +98,27 @@
     <string name="enable_ripple_effect_summary">Show ripple animation when unlocking with fingerprint</string>
 
     <!-- Notifications -->
+    <string name="molecular_dynamic_bar_title">Dynamic Bar</string>
+    <string name="molecular_dynamic_bar_summary">Dynamic Island pill for media, charging, calls &amp; alerts</string>
+    <string name="dynamic_bar_enable_title">Enable Dynamic Bar</string>
+    <string name="dynamic_bar_appearance_category_title">Appearance</string>
+    <string name="dynamic_bar_center_island_title">Dynamic Island mode</string>
+    <string name="dynamic_bar_center_island_summary">Center the pill around the top camera cutout</string>
+    <string name="dynamic_bar_card_style_title">Expanded card style</string>
+    <string name="dynamic_bar_card_style_frosted">Frosted glass</string>
+    <string name="dynamic_bar_card_style_shade">Shade colors</string>
+    <string name="dynamic_bar_card_style_black">Solid black</string>
+    <string name="dynamic_bar_chip_morph_title">Morphing animation</string>
+    <string name="dynamic_bar_chip_morph_summary">Smoothly morph chip into the expanded card</string>
+    <string name="dynamic_bar_behavior_category_title">Behavior</string>
+    <string name="dynamic_bar_keyguard_title">Show on lock screen</string>
+    <string name="dynamic_bar_keyguard_summary">Display Dynamic Bar chip on the lock screen</string>
+    <string name="dynamic_bar_compact_notifications_title">Compact notifications</string>
+    <string name="dynamic_bar_compact_notifications_summary">Show incoming notifications as a compact pill first</string>
+    <string name="dynamic_bar_haptics_title">Haptic feedback</string>
+    <string name="dynamic_bar_haptics_summary">Vibrate gently when tapping Dynamic Bar</string>
+    <string name="dynamic_bar_lyrics_title">Synced lyrics</string>
+    <string name="dynamic_bar_lyrics_summary">Show synced lyrics inside the expanded media card</string>
     <string name="molecular_headsup_category_title">Heads-up</string>
     <string name="heads_up_notifications_title">Heads-up notifications</string>
     <string name="heads_up_notifications_summary">Show floating pop-up notifications at the top of the screen</string>

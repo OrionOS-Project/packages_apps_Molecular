@@ -94,6 +94,27 @@
     <string name="enable_ripple_effect_summary">Tampilkan animasi riak saat membuka kunci dengan sidik jari</string>
 
     <!-- Notifications -->
+    <string name="molecular_dynamic_bar_title">Dynamic Bar</string>
+    <string name="molecular_dynamic_bar_summary">Pil ala Dynamic Island untuk media, pengisian daya, panggilan &amp; notifikasi</string>
+    <string name="dynamic_bar_enable_title">Aktifkan Dynamic Bar</string>
+    <string name="dynamic_bar_appearance_category_title">Tampilan</string>
+    <string name="dynamic_bar_center_island_title">Mode Dynamic Island</string>
+    <string name="dynamic_bar_center_island_summary">Posisikan pil di tengah mengikuti lubang kamera depan</string>
+    <string name="dynamic_bar_card_style_title">Gaya kartu diperluas</string>
+    <string name="dynamic_bar_card_style_frosted">Kaca buram (Frosted)</string>
+    <string name="dynamic_bar_card_style_shade">Warna panel notifikasi</string>
+    <string name="dynamic_bar_card_style_black">Hitam pekat</string>
+    <string name="dynamic_bar_chip_morph_title">Animasi morphing</string>
+    <string name="dynamic_bar_chip_morph_summary">Ubah pil secara mulus menjadi kartu yang diperluas</string>
+    <string name="dynamic_bar_behavior_category_title">Perilaku</string>
+    <string name="dynamic_bar_keyguard_title">Tampilkan di layar kunci</string>
+    <string name="dynamic_bar_keyguard_summary">Tampilkan pil Dynamic Bar di layar kunci</string>
+    <string name="dynamic_bar_compact_notifications_title">Notifikasi ringkas</string>
+    <string name="dynamic_bar_compact_notifications_summary">Tampilkan notifikasi masuk sebagai pil ringkas terlebih dahulu</string>
+    <string name="dynamic_bar_haptics_title">Umpan balik haptik</string>
+    <string name="dynamic_bar_haptics_summary">Berikan getaran halus saat mengetuk Dynamic Bar</string>
+    <string name="dynamic_bar_lyrics_title">Lirik tersinkronisasi</string>
+    <string name="dynamic_bar_lyrics_summary">Tampilkan lirik lagu di dalam kartu media yang diperluas</string>
     <string name="molecular_headsup_category_title">Notifikasi mengambang</string>
     <string name="heads_up_notifications_title">Notifikasi mengambang (Heads-up)</string>
     <string name="heads_up_notifications_summary">Tampilkan notifikasi pop-up di bagian atas layar</string>

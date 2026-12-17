@@ -13,6 +13,12 @@
         android:summary="@string/molecular_open_notification_settings_summary"
         android:fragment="com.android.settings.notification.ConfigureNotificationSettings" />
 
+    <Preference
+        android:key="molecular_dynamic_bar"
+        android:title="@string/molecular_dynamic_bar_title"
+        android:summary="@string/molecular_dynamic_bar_summary"
+        android:fragment="com.orion.molecular.fragments.DynamicBarFragment" />
+
     <PreferenceCategory
         android:key="molecular_headsup_category"
         android:title="@string/molecular_headsup_category_title">

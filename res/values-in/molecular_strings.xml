@@ -116,6 +116,34 @@
     <string name="hide_screen_capture_status_title">Sembunyikan status tangkapan layar</string>
     <string name="hide_screen_capture_status_summary">Cegah aplikasi mendeteksi tangkapan layar dan perekaman layar</string>
 
+    <!-- Spoofing -->
+    <string name="molecular_spoofing_title">Spoofing</string>
+    <string name="molecular_spoofing_summary">Play Integrity, Keybox, Google Photos &amp; FPS Game</string>
+    <string name="molecular_spoofing_pif_category_title">Play Integrity &amp; Atestasi</string>
+    <string name="molecular_spoofing_apps_category_title">Aplikasi Google</string>
+    <string name="molecular_spoofing_games_category_title">Game</string>
+    <string name="spoof_configured">Terkonfigurasi</string>
+    <string name="spoof_not_configured">Belum dikonfigurasi</string>
+    <string name="spoof_invalid_file">File konfigurasi tidak valid</string>
+    <string name="spoof_pif_import_title">Impor PIF JSON</string>
+    <string name="spoof_pif_loaded_model">Terpasang: <xliff:g id="model" example="Pixel 9 Pro">%1$s</xliff:g></string>
+    <string name="spoof_pif_imported">Konfigurasi PIF berhasil diimpor</string>
+    <string name="spoof_pif_clear_title">Hapus konfigurasi PIF</string>
+    <string name="spoof_pif_clear_summary">Hapus fingerprint Play Integrity yang tersimpan</string>
+    <string name="spoof_pif_cleared">Konfigurasi PIF dihapus</string>
+    <string name="spoof_keybox_import_title">Impor Keybox XML</string>
+    <string name="spoof_keybox_imported">Keybox berhasil diimpor</string>
+    <string name="spoof_keybox_clear_title">Hapus Keybox</string>
+    <string name="spoof_keybox_clear_summary">Hapus keybox TrickyStore yang tersimpan</string>
+    <string name="spoof_keybox_cleared">Keybox dihapus</string>
+    <string name="spoof_pif_photos_title">Penyimpanan Google Photos tanpa batas</string>
+    <string name="spoof_pif_photos_summary">Samarkan perangkat sebagai Pixel XL untuk pencadangan Google Photos</string>
+    <string name="spoof_game_fps_title">Buka FPS tinggi di game</string>
+    <string name="spoof_game_fps_summary">Samarkan model perangkat pada game yang didukung untuk membuka FPS tinggi</string>
+    <string name="spoof_gameprops_import_title">Impor GameProps JSON kustom</string>
+    <string name="spoof_gameprops_import_summary">Muat profil perangkat per-game kustom dari penyimpanan</string>
+    <string name="spoof_gameprops_imported">Konfigurasi GameProps berhasil diimpor</string>
+
     <string name="molecular_website_title">Situs Resmi</string>
     <string name="molecular_github_title">Organisasi GitHub</string>
 </resources>

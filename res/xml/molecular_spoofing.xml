@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-FileCopyrightText: 2026 The OrionOS Project
+     SPDX-License-Identifier: Apache-2.0
+-->
+<PreferenceScreen xmlns:android="http://schemas.android.com/apk/res/android"
+    android:title="@string/molecular_spoofing_title">
+
+    <PreferenceCategory
+        android:key="molecular_spoofing_pif_category"
+        android:title="@string/molecular_spoofing_pif_category_title">
+
+        <Preference
+            android:key="spoof_pif_import"
+            android:title="@string/spoof_pif_import_title"
+            android:summary="@string/spoof_not_configured" />
+
+        <Preference
+            android:key="spoof_pif_clear"
+            android:title="@string/spoof_pif_clear_title"
+            android:summary="@string/spoof_pif_clear_summary" />
+
+        <Preference
+            android:key="spoof_keybox_import"
+            android:title="@string/spoof_keybox_import_title"
+            android:summary="@string/spoof_not_configured" />
+
+        <Preference
+            android:key="spoof_keybox_clear"
+            android:title="@string/spoof_keybox_clear_title"
+            android:summary="@string/spoof_keybox_clear_summary" />
+    </PreferenceCategory>
+
+    <PreferenceCategory
+        android:key="molecular_spoofing_apps_category"
+        android:title="@string/molecular_spoofing_apps_category_title">
+
+        <com.orion.support.preferences.SecureSettingSwitchPreference
+            android:key="spoof_pif_photos"
+            android:title="@string/spoof_pif_photos_title"
+            android:summary="@string/spoof_pif_photos_summary"
+            android:defaultValue="true" />
+    </PreferenceCategory>
+
+    <PreferenceCategory
+        android:key="molecular_spoofing_games_category"
+        android:title="@string/molecular_spoofing_games_category_title">
+
+        <SwitchPreferenceCompat
+            android:key="spoof_game_fps_toggle"
+            android:title="@string/spoof_game_fps_title"
+            android:summary="@string/spoof_game_fps_summary"
+            android:defaultValue="false" />
+
+        <Preference
+            android:key="spoof_gameprops_import"
+            android:title="@string/spoof_gameprops_import_title"
+            android:summary="@string/spoof_gameprops_import_summary" />
+    </PreferenceCategory>
+</PreferenceScreen>

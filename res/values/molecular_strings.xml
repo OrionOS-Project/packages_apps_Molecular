@@ -120,6 +120,34 @@
     <string name="hide_screen_capture_status_title">Hide screen capture status</string>
     <string name="hide_screen_capture_status_summary">Prevent apps from detecting screenshots and screen recordings</string>
 
+    <!-- Spoofing -->
+    <string name="molecular_spoofing_title">Spoofing</string>
+    <string name="molecular_spoofing_summary">Play Integrity, Keybox, Google Photos &amp; Game FPS</string>
+    <string name="molecular_spoofing_pif_category_title">Play Integrity &amp; Attestation</string>
+    <string name="molecular_spoofing_apps_category_title">Google apps</string>
+    <string name="molecular_spoofing_games_category_title">Games</string>
+    <string name="spoof_configured">Configured</string>
+    <string name="spoof_not_configured">Not configured</string>
+    <string name="spoof_invalid_file">Invalid configuration file</string>
+    <string name="spoof_pif_import_title">Import PIF JSON</string>
+    <string name="spoof_pif_loaded_model">Loaded: <xliff:g id="model" example="Pixel 9 Pro">%1$s</xliff:g></string>
+    <string name="spoof_pif_imported">PIF configuration imported</string>
+    <string name="spoof_pif_clear_title">Clear PIF configuration</string>
+    <string name="spoof_pif_clear_summary">Remove stored Play Integrity fingerprint</string>
+    <string name="spoof_pif_cleared">PIF configuration cleared</string>
+    <string name="spoof_keybox_import_title">Import Keybox XML</string>
+    <string name="spoof_keybox_imported">Keybox imported</string>
+    <string name="spoof_keybox_clear_title">Clear Keybox</string>
+    <string name="spoof_keybox_clear_summary">Remove stored TrickyStore keybox</string>
+    <string name="spoof_keybox_cleared">Keybox cleared</string>
+    <string name="spoof_pif_photos_title">Unlimited Google Photos storage</string>
+    <string name="spoof_pif_photos_summary">Spoof device as Pixel XL for Google Photos backup</string>
+    <string name="spoof_game_fps_title">Unlock higher FPS in games</string>
+    <string name="spoof_game_fps_summary">Spoof device model for supported games to unlock high frame rates</string>
+    <string name="spoof_gameprops_import_title">Import custom GameProps JSON</string>
+    <string name="spoof_gameprops_import_summary">Load custom per-game device profiles from storage</string>
+    <string name="spoof_gameprops_imported">GameProps configuration imported</string>
+
     <!-- About OrionOS -->
     <string name="molecular_website_title">Official Website</string>
     <string name="molecular_website_summary" translatable="false">https://www.orionos-project.com</string>

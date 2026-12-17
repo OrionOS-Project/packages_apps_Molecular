@@ -6,6 +6,12 @@
 <PreferenceScreen xmlns:android="http://schemas.android.com/apk/res/android"
     android:title="@string/molecular_misc_title">
 
+    <Preference
+        android:key="molecular_spoofing"
+        android:title="@string/molecular_spoofing_title"
+        android:summary="@string/molecular_spoofing_summary"
+        android:fragment="com.orion.molecular.fragments.SpoofingFragment" />
+
     <PreferenceCategory
         android:key="molecular_misc_apps_category"
         android:title="@string/molecular_misc_apps_category_title">

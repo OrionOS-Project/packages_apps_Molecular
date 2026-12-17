@@ -97,6 +97,9 @@
     <string name="molecular_misc_apps_category_title">Aplikasi &amp; paket</string>
     <string name="pm_downgrade_allowed_title">Izinkan downgrade aplikasi</string>
     <string name="pm_downgrade_allowed_summary">Izinkan pemasangan versi aplikasi yang lebih lama menimpa versi baru</string>
+    <string name="molecular_misc_privacy_category_title">Privasi</string>
+    <string name="hide_screen_capture_status_title">Sembunyikan status tangkapan layar</string>
+    <string name="hide_screen_capture_status_summary">Cegah aplikasi mendeteksi tangkapan layar dan perekaman layar</string>
 
     <string name="molecular_website_title">Situs Resmi</string>
     <string name="molecular_github_title">Organisasi GitHub</string>

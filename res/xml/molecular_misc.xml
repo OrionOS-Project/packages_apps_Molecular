@@ -16,4 +16,15 @@
             android:summary="@string/pm_downgrade_allowed_summary"
             android:defaultValue="false" />
     </PreferenceCategory>
+
+    <PreferenceCategory
+        android:key="molecular_misc_privacy_category"
+        android:title="@string/molecular_misc_privacy_category_title">
+
+        <com.orion.support.preferences.GlobalSettingSwitchPreference
+            android:key="hide_screen_capture_status"
+            android:title="@string/hide_screen_capture_status_title"
+            android:summary="@string/hide_screen_capture_status_summary"
+            android:defaultValue="false" />
+    </PreferenceCategory>
 </PreferenceScreen>

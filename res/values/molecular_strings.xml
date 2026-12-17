@@ -101,6 +101,9 @@
     <string name="molecular_misc_apps_category_title">Apps &amp; packages</string>
     <string name="pm_downgrade_allowed_title">Allow application downgrade</string>
     <string name="pm_downgrade_allowed_summary">Allow installing older versions of apps over newer ones</string>
+    <string name="molecular_misc_privacy_category_title">Privacy</string>
+    <string name="hide_screen_capture_status_title">Hide screen capture status</string>
+    <string name="hide_screen_capture_status_summary">Prevent apps from detecting screenshots and screen recordings</string>
 
     <!-- About OrionOS -->
     <string name="molecular_website_title">Official Website</string>

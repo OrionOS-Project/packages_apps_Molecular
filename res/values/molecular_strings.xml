@@ -51,6 +51,11 @@
     <string name="molecular_open_notification_settings_title">System notification settings</string>
     <string name="molecular_open_notification_settings_summary">Configure app notifications and Do Not Disturb</string>
 
+    <!-- Buttons & gestures -->
+    <string name="molecular_gestures_category_title">Gestures</string>
+    <string name="three_finger_gesture_title">Swipe to screenshot</string>
+    <string name="three_finger_gesture_summary">Swipe down with three fingers to take a screenshot</string>
+
     <!-- About OrionOS -->
     <string name="molecular_website_title">Official Website</string>
     <string name="molecular_website_summary" translatable="false">https://www.orionos-project.com</string>

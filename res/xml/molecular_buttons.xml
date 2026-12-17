@@ -23,4 +23,15 @@
         android:summary="@string/summary_placeholder"
         android:fragment="com.android.settings.gestures.GestureSettings"
         settings:controller="com.android.settings.gestures.GesturesSettingPreferenceController" />
+
+    <PreferenceCategory
+        android:key="molecular_gestures_category"
+        android:title="@string/molecular_gestures_category_title">
+
+        <com.orion.support.preferences.SystemSettingSwitchPreference
+            android:key="three_finger_gesture"
+            android:title="@string/three_finger_gesture_title"
+            android:summary="@string/three_finger_gesture_summary"
+            android:defaultValue="false" />
+    </PreferenceCategory>
 </PreferenceScreen>

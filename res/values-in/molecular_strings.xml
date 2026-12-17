@@ -47,6 +47,11 @@
     <string name="molecular_open_notification_settings_title">Setelan notifikasi sistem</string>
     <string name="molecular_open_notification_settings_summary">Atur notifikasi aplikasi dan Jangan Ganggu</string>
 
+    <!-- Buttons & gestures -->
+    <string name="molecular_gestures_category_title">Gestur</string>
+    <string name="three_finger_gesture_title">Usap untuk tangkapan layar</string>
+    <string name="three_finger_gesture_summary">Usap ke bawah dengan tiga jari untuk mengambil tangkapan layar</string>
+
     <string name="molecular_website_title">Situs Resmi</string>
     <string name="molecular_github_title">Organisasi GitHub</string>
 </resources>

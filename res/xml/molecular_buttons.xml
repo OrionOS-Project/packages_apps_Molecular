@@ -34,4 +34,15 @@
             android:summary="@string/three_finger_gesture_summary"
             android:defaultValue="false" />
     </PreferenceCategory>
+
+    <PreferenceCategory
+        android:key="molecular_power_menu_category"
+        android:title="@string/molecular_power_menu_category_title">
+
+        <com.orion.support.preferences.SystemSettingSwitchPreference
+            android:key="lockscreen_enable_power_menu"
+            android:title="@string/lockscreen_enable_power_menu_title"
+            android:summary="@string/lockscreen_enable_power_menu_summary"
+            android:defaultValue="true" />
+    </PreferenceCategory>
 </PreferenceScreen>

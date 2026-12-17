@@ -6,9 +6,14 @@
 <PreferenceScreen xmlns:android="http://schemas.android.com/apk/res/android"
     android:title="@string/molecular_misc_title">
 
-    <Preference
-        android:key="molecular_misc_placeholder"
-        android:title="@string/molecular_coming_soon_title"
-        android:summary="@string/molecular_coming_soon_summary"
-        android:selectable="false" />
+    <PreferenceCategory
+        android:key="molecular_misc_apps_category"
+        android:title="@string/molecular_misc_apps_category_title">
+
+        <com.orion.support.preferences.GlobalSettingSwitchPreference
+            android:key="pm_downgrade_allowed"
+            android:title="@string/pm_downgrade_allowed_title"
+            android:summary="@string/pm_downgrade_allowed_summary"
+            android:defaultValue="false" />
+    </PreferenceCategory>
 </PreferenceScreen>

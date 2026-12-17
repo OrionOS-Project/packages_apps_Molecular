@@ -47,10 +47,39 @@
     <string name="molecular_open_notification_settings_title">Setelan notifikasi sistem</string>
     <string name="molecular_open_notification_settings_summary">Atur notifikasi aplikasi dan Jangan Ganggu</string>
 
+    <!-- Status bar -->
+    <string name="molecular_statusbar_icons_category_title">Ikon</string>
+    <string name="show_fourg_icon_title">Ikon 4G</string>
+    <string name="show_fourg_icon_summary">Tampilkan ikon 4G pada indikator sinyal sebagai pengganti LTE</string>
+    <string name="data_disabled_icon_title">Indikator data nonaktif</string>
+    <string name="data_disabled_icon_summary">Tampilkan indikator di samping ikon sinyal saat data seluler dimatikan</string>
+    <string name="wifi_standard_icon_title">Standar Wi-Fi</string>
+    <string name="wifi_standard_icon_summary">Tampilkan badge generasi Wi-Fi di samping ikon sinyal Wi-Fi</string>
+
+    <!-- Lock screen -->
+    <string name="molecular_lockscreen_fp_category_title">Sidik jari</string>
+    <string name="enable_ripple_effect_title">Efek riak saat membuka kunci</string>
+    <string name="enable_ripple_effect_summary">Tampilkan animasi riak saat membuka kunci dengan sidik jari</string>
+
+    <!-- Notifications -->
+    <string name="molecular_headsup_category_title">Notifikasi mengambang</string>
+    <string name="heads_up_notifications_title">Notifikasi mengambang (Heads-up)</string>
+    <string name="heads_up_notifications_summary">Tampilkan notifikasi pop-up di bagian atas layar</string>
+    <string name="heads_up_timeout_title">Durasi tampil Heads-up</string>
+    <string name="heads_up_timeout_summary">Durasi sebelum notifikasi mengambang menghilang otomatis</string>
+
     <!-- Buttons & gestures -->
     <string name="molecular_gestures_category_title">Gestur</string>
     <string name="three_finger_gesture_title">Usap untuk tangkapan layar</string>
     <string name="three_finger_gesture_summary">Usap ke bawah dengan tiga jari untuk mengambil tangkapan layar</string>
+    <string name="molecular_power_menu_category_title">Menu daya</string>
+    <string name="lockscreen_enable_power_menu_title">Menu daya di layar kunci aman</string>
+    <string name="lockscreen_enable_power_menu_summary">Izinkan akses menu daya saat perangkat dalam keadaan terkunci</string>
+
+    <!-- Miscellaneous -->
+    <string name="molecular_misc_apps_category_title">Aplikasi &amp; paket</string>
+    <string name="pm_downgrade_allowed_title">Izinkan downgrade aplikasi</string>
+    <string name="pm_downgrade_allowed_summary">Izinkan pemasangan versi aplikasi yang lebih lama menimpa versi baru</string>
 
     <string name="molecular_website_title">Situs Resmi</string>
     <string name="molecular_github_title">Organisasi GitHub</string>

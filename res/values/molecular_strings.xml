@@ -51,10 +51,39 @@
     <string name="molecular_open_notification_settings_title">System notification settings</string>
     <string name="molecular_open_notification_settings_summary">Configure app notifications and Do Not Disturb</string>
 
+    <!-- Status bar -->
+    <string name="molecular_statusbar_icons_category_title">Icons</string>
+    <string name="show_fourg_icon_title">4G icon</string>
+    <string name="show_fourg_icon_summary">Display 4G icon in signal indicator instead of LTE</string>
+    <string name="data_disabled_icon_title">Data disabled indicator</string>
+    <string name="data_disabled_icon_summary">Display an indicator next to the signal icon when mobile data is disabled</string>
+    <string name="wifi_standard_icon_title">Wi-Fi standard</string>
+    <string name="wifi_standard_icon_summary">Display Wi-Fi generation badge next to the Wi-Fi signal</string>
+
+    <!-- Lock screen -->
+    <string name="molecular_lockscreen_fp_category_title">Fingerprint</string>
+    <string name="enable_ripple_effect_title">Unlock ripple effect</string>
+    <string name="enable_ripple_effect_summary">Show ripple animation when unlocking with fingerprint</string>
+
+    <!-- Notifications -->
+    <string name="molecular_headsup_category_title">Heads-up</string>
+    <string name="heads_up_notifications_title">Heads-up notifications</string>
+    <string name="heads_up_notifications_summary">Show floating pop-up notifications at the top of the screen</string>
+    <string name="heads_up_timeout_title">Heads-up timeout</string>
+    <string name="heads_up_timeout_summary">Time before heads-up notifications automatically dismiss</string>
+
     <!-- Buttons & gestures -->
     <string name="molecular_gestures_category_title">Gestures</string>
     <string name="three_finger_gesture_title">Swipe to screenshot</string>
     <string name="three_finger_gesture_summary">Swipe down with three fingers to take a screenshot</string>
+    <string name="molecular_power_menu_category_title">Power menu</string>
+    <string name="lockscreen_enable_power_menu_title">Power menu on secure lock screen</string>
+    <string name="lockscreen_enable_power_menu_summary">Allow accessing the power menu while the device is locked</string>
+
+    <!-- Miscellaneous -->
+    <string name="molecular_misc_apps_category_title">Apps &amp; packages</string>
+    <string name="pm_downgrade_allowed_title">Allow application downgrade</string>
+    <string name="pm_downgrade_allowed_summary">Allow installing older versions of apps over newer ones</string>
 
     <!-- About OrionOS -->
     <string name="molecular_website_title">Official Website</string>

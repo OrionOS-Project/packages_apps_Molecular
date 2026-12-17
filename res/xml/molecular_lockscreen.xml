@@ -12,9 +12,14 @@
         android:summary="@string/molecular_open_lockscreen_settings_summary"
         android:fragment="com.android.settings.security.LockscreenDashboardFragment" />
 
-    <Preference
-        android:key="molecular_lockscreen_placeholder"
-        android:title="@string/molecular_coming_soon_title"
-        android:summary="@string/molecular_coming_soon_summary"
-        android:selectable="false" />
+    <PreferenceCategory
+        android:key="molecular_lockscreen_fp_category"
+        android:title="@string/molecular_lockscreen_fp_category_title">
+
+        <com.orion.support.preferences.SystemSettingSwitchPreference
+            android:key="enable_ripple_effect"
+            android:title="@string/enable_ripple_effect_title"
+            android:summary="@string/enable_ripple_effect_summary"
+            android:defaultValue="true" />
+    </PreferenceCategory>
 </PreferenceScreen>

@@ -4,6 +4,7 @@
      SPDX-License-Identifier: Apache-2.0
 -->
 <PreferenceScreen xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:settings="http://schemas.android.com/apk/res-auto"
     android:title="@string/molecular_notifications_title">
 
     <Preference
@@ -12,9 +13,24 @@
         android:summary="@string/molecular_open_notification_settings_summary"
         android:fragment="com.android.settings.notification.ConfigureNotificationSettings" />
 
-    <Preference
-        android:key="molecular_notifications_placeholder"
-        android:title="@string/molecular_coming_soon_title"
-        android:summary="@string/molecular_coming_soon_summary"
-        android:selectable="false" />
+    <PreferenceCategory
+        android:key="molecular_headsup_category"
+        android:title="@string/molecular_headsup_category_title">
+
+        <com.orion.support.preferences.GlobalSettingSwitchPreference
+            android:key="heads_up_notifications_enabled"
+            android:title="@string/heads_up_notifications_title"
+            android:summary="@string/heads_up_notifications_summary"
+            android:defaultValue="true" />
+
+        <com.orion.support.preferences.SystemSettingSeekBarPreference
+            android:key="heads_up_timeout"
+            android:title="@string/heads_up_timeout_title"
+            android:summary="@string/heads_up_timeout_summary"
+            android:defaultValue="5"
+            android:max="10"
+            settings:min="2"
+            settings:units="s"
+            android:dependency="heads_up_notifications_enabled" />
+    </PreferenceCategory>
 </PreferenceScreen>

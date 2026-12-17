@@ -71,6 +71,9 @@
     <string name="qs_brightness_slider_haptic_summary">Berikan getaran halus saat mengubah kecerahan</string>
 
     <!-- Lock screen -->
+    <string name="molecular_lockscreen_interface_category_title">Antarmuka</string>
+    <string name="lockscreen_battery_info_title">Info pengisian daya</string>
+    <string name="lockscreen_battery_info_summary">Tampilkan arus, voltase, dan suhu baterai di layar kunci saat mengisi daya</string>
     <string name="molecular_lockscreen_fp_category_title">Sidik jari</string>
     <string name="enable_ripple_effect_title">Efek riak saat membuka kunci</string>
     <string name="enable_ripple_effect_summary">Tampilkan animasi riak saat membuka kunci dengan sidik jari</string>

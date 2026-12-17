@@ -75,6 +75,9 @@
     <string name="qs_brightness_slider_haptic_summary">Provide haptic feedback when adjusting brightness</string>
 
     <!-- Lock screen -->
+    <string name="molecular_lockscreen_interface_category_title">Interface</string>
+    <string name="lockscreen_battery_info_title">Charging info</string>
+    <string name="lockscreen_battery_info_summary">Display charging current, voltage, and battery temperature on lock screen</string>
     <string name="molecular_lockscreen_fp_category_title">Fingerprint</string>
     <string name="enable_ripple_effect_title">Unlock ripple effect</string>
     <string name="enable_ripple_effect_summary">Show ripple animation when unlocking with fingerprint</string>

@@ -9,11 +9,13 @@ import android.app.settings.SettingsEnums
 import android.content.Context
 import android.os.Bundle
 import android.os.UserHandle
+import android.provider.Settings
 import androidx.preference.ListPreference
 import androidx.preference.SwitchPreferenceCompat
 import com.android.settings.R
 import com.android.settings.dashboard.DashboardFragment
 import lineageos.providers.LineageSettings
+import org.json.JSONObject
 
 abstract class MolecularBaseFragment : DashboardFragment() {
     override fun getMetricsCategory(): Int = SettingsEnums.SETTINGS_HOMEPAGE
@@ -24,6 +26,52 @@ abstract class MolecularBaseFragment : DashboardFragment() {
 class ThemesFragment : MolecularBaseFragment() {
     override fun getLogTag(): String = "MolecularThemes"
     override fun getPreferenceScreenResId(): Int = R.xml.molecular_themes
+
+    override fun onCreate(icicle: Bundle?) {
+        super.onCreate(icicle)
+        setupThemeStyle()
+    }
+
+    private fun setupThemeStyle() {
+        val stylePref = findPreference<ListPreference>("molecular_theme_style") ?: return
+        val resolver = requireContext().contentResolver
+        val raw = Settings.Secure.getStringForUser(
+            resolver, Settings.Secure.THEME_CUSTOMIZATION_OVERLAY_PACKAGES, UserHandle.USER_CURRENT
+        )
+        val json = try {
+            if (raw.isNullOrEmpty()) JSONObject() else JSONObject(raw)
+        } catch (_: Exception) {
+            JSONObject()
+        }
+        val currentStyle = json.optString(THEME_STYLE_KEY, "TONAL_SPOT")
+        stylePref.value = currentStyle
+        stylePref.summary = stylePref.entry ?: currentStyle
+        stylePref.setOnPreferenceChangeListener { _, newValue ->
+            val selected = newValue as String
+            val updated = try {
+                val cur = Settings.Secure.getStringForUser(
+                    resolver, Settings.Secure.THEME_CUSTOMIZATION_OVERLAY_PACKAGES, UserHandle.USER_CURRENT
+                )
+                if (cur.isNullOrEmpty()) JSONObject() else JSONObject(cur)
+            } catch (_: Exception) {
+                JSONObject()
+            }
+            updated.put(THEME_STYLE_KEY, selected)
+            Settings.Secure.putStringForUser(
+                resolver,
+                Settings.Secure.THEME_CUSTOMIZATION_OVERLAY_PACKAGES,
+                updated.toString(),
+                UserHandle.USER_CURRENT
+            )
+            val idx = stylePref.findIndexOfValue(selected)
+            if (idx >= 0) stylePref.summary = stylePref.entries[idx]
+            true
+        }
+    }
+
+    companion object {
+        private const val THEME_STYLE_KEY = "android.theme.customization.theme_style"
+    }
 }
 
 class StatusBarFragment : MolecularBaseFragment() {

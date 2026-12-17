@@ -47,6 +47,17 @@
     <string name="molecular_open_notification_settings_title">Setelan notifikasi sistem</string>
     <string name="molecular_open_notification_settings_summary">Atur notifikasi aplikasi dan Jangan Ganggu</string>
 
+    <!-- Themes -->
+    <string name="molecular_themes_monet_category_title">Mesin Monet</string>
+    <string name="monet_theme_style_title">Gaya warna</string>
+    <string name="monet_theme_style_tonal_spot">Tonal Spot (Bawaan)</string>
+    <string name="monet_theme_style_vibrant">Vibrant</string>
+    <string name="monet_theme_style_expressive">Ekspresif</string>
+    <string name="monet_theme_style_spritz">Spritz</string>
+    <string name="monet_theme_style_rainbow">Pelangi</string>
+    <string name="monet_theme_style_fruit_salad">Fruit Salad</string>
+    <string name="monet_theme_style_monochromatic">Monokrom</string>
+
     <!-- Status bar -->
     <string name="molecular_statusbar_icons_category_title">Ikon</string>
     <string name="show_fourg_icon_title">Ikon 4G</string>

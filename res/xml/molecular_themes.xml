@@ -18,4 +18,16 @@
         android:title="@string/molecular_open_dark_theme_title"
         android:summary="@string/molecular_open_dark_theme_summary"
         android:fragment="com.android.settings.display.darkmode.DarkModeSettingsFragment" />
+
+    <PreferenceCategory
+        android:key="molecular_themes_monet_category"
+        android:title="@string/molecular_themes_monet_category_title">
+
+        <ListPreference
+            android:key="molecular_theme_style"
+            android:title="@string/monet_theme_style_title"
+            android:entries="@array/monet_theme_style_entries"
+            android:entryValues="@array/monet_theme_style_values"
+            android:defaultValue="TONAL_SPOT" />
+    </PreferenceCategory>
 </PreferenceScreen>

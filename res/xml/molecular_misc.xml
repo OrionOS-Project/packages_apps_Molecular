@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-FileCopyrightText: 2026 The OrionOS Project
+     SPDX-License-Identifier: Apache-2.0
+-->
+<PreferenceScreen xmlns:android="http://schemas.android.com/apk/res/android"
+    android:title="@string/molecular_misc_title">
+
+    <Preference
+        android:key="molecular_misc_placeholder"
+        android:title="@string/molecular_coming_soon_title"
+        android:summary="@string/molecular_coming_soon_summary"
+        android:selectable="false" />
+</PreferenceScreen>

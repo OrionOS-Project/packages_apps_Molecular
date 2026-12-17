@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-FileCopyrightText: 2026 The OrionOS Project
+     SPDX-License-Identifier: Apache-2.0
+-->
+<PreferenceScreen xmlns:android="http://schemas.android.com/apk/res/android"
+    android:key="molecular_pref_screen"
+    android:title="@string/molecular_title">
+
+    <com.android.settingslib.widget.LayoutPreference
+        android:key="molecular_homepage"
+        android:layout="@layout/molecular_homepage_layout"
+        android:selectable="false" />
+</PreferenceScreen>

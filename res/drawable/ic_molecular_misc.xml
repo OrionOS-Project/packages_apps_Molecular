@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-FileCopyrightText: 2026 The OrionOS Project
+     SPDX-License-Identifier: Apache-2.0
+-->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp"
+    android:height="24dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+    <!-- Miscellaneous extension/spark icon -->
+    <path
+        android:fillColor="@color/settingslib_materialColorOnPrimaryContainer"
+        android:pathData="M11,21v-2H7c-0.55,0 -1.02,-0.2 -1.41,-0.59C5.2,18.02 5,17.55 5,17v-4H3c-0.55,0 -1.02,-0.2 -1.41,-0.59C1.2,12.02 1,11.55 1,11s0.2,-1.02 0.59,-1.41C1.98,9.2 2.45,9 3,9h2V5c0,-0.55 0.2,-1.02 0.59,-1.41C5.98,3.2 6.45,3 7,3h4V1c0,-0.55 0.2,-1.02 0.59,-1.41C11.98,-0.8 12.45,-1 13,-1s1.02,0.2 1.41,0.59C14.8,-0.02 15,0.45 15,1v2h4c0.55,0 1.02,0.2 1.41,0.59C20.8,3.98 21,4.45 21,5v4h2v6h-2v2c0,0.55 -0.2,1.02 -0.59,1.41C20.02,18.8 19.55,19 19,19h-4v2h-4ZM7,17h12V5H7v12Z" />
+</vector>

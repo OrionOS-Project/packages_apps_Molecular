@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-FileCopyrightText: 2026 The OrionOS Project
+     SPDX-License-Identifier: Apache-2.0
+-->
+<PreferenceScreen xmlns:android="http://schemas.android.com/apk/res/android"
+    android:title="@string/molecular_themes_title">
+
+    <Preference
+        android:key="molecular_wallpaper_style"
+        android:title="@string/molecular_open_wallpaper_style_title"
+        android:summary="@string/molecular_open_wallpaper_style_summary">
+        <intent android:action="android.intent.action.SET_WALLPAPER" />
+    </Preference>
+
+    <Preference
+        android:key="molecular_dark_theme"
+        android:title="@string/molecular_open_dark_theme_title"
+        android:summary="@string/molecular_open_dark_theme_summary"
+        android:fragment="com.android.settings.display.darkmode.DarkModeSettingsFragment" />
+</PreferenceScreen>

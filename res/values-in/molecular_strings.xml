@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-FileCopyrightText: 2026 The OrionOS Project
+     SPDX-License-Identifier: Apache-2.0
+-->
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="molecular_title">Molecular</string>
+    <string name="molecular_summary">Kustomisasi &amp; fitur ekstra OrionOS</string>
+    <string name="molecular_greeting">Halo, <xliff:g id="name" example="Pengguna">%1$s</xliff:g></string>
+
+    <string name="molecular_themes_title">Tema</string>
+    <string name="molecular_themes_summary">Warna, gaya &amp; tampilan</string>
+
+    <string name="molecular_statusbar_title">Bilah status</string>
+    <string name="molecular_statusbar_summary">Jam, ikon &amp; baterai</string>
+
+    <string name="molecular_qs_title">Setelan Cepat</string>
+    <string name="molecular_qs_summary">Ubin, tata letak &amp; panel</string>
+
+    <string name="molecular_lockscreen_title">Layar kunci</string>
+    <string name="molecular_lockscreen_summary">Jam, media &amp; pintasan</string>
+
+    <string name="molecular_notifications_title">Notifikasi</string>
+    <string name="molecular_notifications_summary">Heads-up &amp; peringatan</string>
+
+    <string name="molecular_buttons_title">Tombol</string>
+    <string name="molecular_buttons_summary">Navigasi &amp; tombol fisik</string>
+
+    <string name="molecular_misc_title">Lainnya</string>
+    <string name="molecular_misc_summary">Tweak sistem tambahan</string>
+
+    <string name="molecular_about_title">Tentang OrionOS</string>
+    <string name="molecular_about_summary">Tautan &amp; info proyek</string>
+
+    <string name="molecular_coming_soon_title">Siap untuk kustomisasi</string>
+    <string name="molecular_coming_soon_summary">Fitur tambahan OrionOS 17.0 akan tampil di sini seiring pengembangan.</string>
+    <string name="molecular_open_system_statusbar_title">Setelan bilah status sistem</string>
+    <string name="molecular_open_system_statusbar_summary">Atur jam, gaya baterai, dan ikon bilah status</string>
+    <string name="molecular_open_system_buttons_title">Setelan tombol sistem</string>
+    <string name="molecular_open_system_buttons_summary">Atur aksi tombol daya, volume, dan navigasi</string>
+    <string name="molecular_open_wallpaper_style_title">Wallpaper &amp; gaya</string>
+    <string name="molecular_open_wallpaper_style_summary">Kustomisasi warna, ikon, dan gaya layar kunci</string>
+    <string name="molecular_open_dark_theme_title">Tema gelap</string>
+    <string name="molecular_open_dark_theme_summary">Ganti tampilan terang dan gelap</string>
+    <string name="molecular_open_lockscreen_settings_title">Preferensi layar kunci</string>
+    <string name="molecular_open_lockscreen_settings_summary">Atur tampilan dan privasi layar kunci</string>
+    <string name="molecular_open_notification_settings_title">Setelan notifikasi sistem</string>
+    <string name="molecular_open_notification_settings_summary">Atur notifikasi aplikasi dan Jangan Ganggu</string>
+
+    <string name="molecular_website_title">Situs Resmi</string>
+    <string name="molecular_github_title">Organisasi GitHub</string>
+</resources>

@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-FileCopyrightText: 2026 The OrionOS Project
+     SPDX-License-Identifier: Apache-2.0
+-->
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="molecular_title">Molecular</string>
+    <string name="molecular_summary">OrionOS customizations &amp; extras</string>
+    <string name="molecular_greeting">Hello, <xliff:g id="name" example="User">%1$s</xliff:g></string>
+    <string name="molecular_hero_subtitle">OrionOS 17.0 • Superoxide</string>
+    <string name="molecular_menu_key" translatable="false">top_level_molecular</string>
+
+    <!-- Category Titles & Summaries -->
+    <string name="molecular_themes_title">Themes</string>
+    <string name="molecular_themes_summary">Colors, styles &amp; display</string>
+
+    <string name="molecular_statusbar_title">Status bar</string>
+    <string name="molecular_statusbar_summary">Clock, icons &amp; battery</string>
+
+    <string name="molecular_qs_title">Quick Settings</string>
+    <string name="molecular_qs_summary">Tiles, layout &amp; panel</string>
+
+    <string name="molecular_lockscreen_title">Lock screen</string>
+    <string name="molecular_lockscreen_summary">Clock, media &amp; shortcuts</string>
+
+    <string name="molecular_notifications_title">Notifications</string>
+    <string name="molecular_notifications_summary">Heads-up &amp; alerts</string>
+
+    <string name="molecular_buttons_title">Buttons</string>
+    <string name="molecular_buttons_summary">Navigation &amp; hardware keys</string>
+
+    <string name="molecular_misc_title">Miscellaneous</string>
+    <string name="molecular_misc_summary">Extra system tweaks</string>
+
+    <string name="molecular_about_title">About OrionOS</string>
+    <string name="molecular_about_summary">Links &amp; project info</string>
+
+    <!-- Subpage Strings -->
+    <string name="molecular_coming_soon_title">Ready for customizations</string>
+    <string name="molecular_coming_soon_summary">Additional OrionOS 17.0 features will appear here as they are added.</string>
+    <string name="molecular_open_system_statusbar_title">System status bar settings</string>
+    <string name="molecular_open_system_statusbar_summary">Configure clock, battery style, and status bar icons</string>
+    <string name="molecular_open_system_buttons_title">System button settings</string>
+    <string name="molecular_open_system_buttons_summary">Configure power, volume, and navigation actions</string>
+    <string name="molecular_open_wallpaper_style_title">Wallpaper &amp; style</string>
+    <string name="molecular_open_wallpaper_style_summary">Customize colors, icons, and lock screen style</string>
+    <string name="molecular_open_dark_theme_title">Dark theme</string>
+    <string name="molecular_open_dark_theme_summary">Switch between light and dark appearance</string>
+    <string name="molecular_open_lockscreen_settings_title">Lock screen preferences</string>
+    <string name="molecular_open_lockscreen_settings_summary">Configure lock screen display and privacy</string>
+    <string name="molecular_open_notification_settings_title">System notification settings</string>
+    <string name="molecular_open_notification_settings_summary">Configure app notifications and Do Not Disturb</string>
+
+    <!-- About OrionOS -->
+    <string name="molecular_website_title">Official Website</string>
+    <string name="molecular_website_summary" translatable="false">https://www.orionos-project.com</string>
+    <string name="molecular_github_title">GitHub Organization</string>
+    <string name="molecular_github_summary" translatable="false">https://github.com/OrionOS-Project</string>
+</resources>

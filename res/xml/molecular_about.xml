@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-FileCopyrightText: 2026 The OrionOS Project
+     SPDX-License-Identifier: Apache-2.0
+-->
+<PreferenceScreen xmlns:android="http://schemas.android.com/apk/res/android"
+    android:title="@string/molecular_about_title">
+
+    <Preference
+        android:key="molecular_website"
+        android:title="@string/molecular_website_title"
+        android:summary="@string/molecular_website_summary">
+        <intent
+            android:action="android.intent.action.VIEW"
+            android:data="https://www.orionos-project.com" />
+    </Preference>
+
+    <Preference
+        android:key="molecular_github"
+        android:title="@string/molecular_github_title"
+        android:summary="@string/molecular_github_summary">
+        <intent
+            android:action="android.intent.action.VIEW"
+            android:data="https://github.com/OrionOS-Project" />
+    </Preference>
+</PreferenceScreen>

@@ -7,7 +7,10 @@ package com.orion.molecular.fragments
 
 import android.app.settings.SettingsEnums
 import android.content.Context
+import android.content.om.IOverlayManager
+import android.content.om.OverlayInfo
 import android.os.Bundle
+import android.os.ServiceManager
 import android.os.UserHandle
 import android.provider.Settings
 import androidx.preference.ListPreference
@@ -30,6 +33,8 @@ class ThemesFragment : MolecularBaseFragment() {
     override fun onCreate(icicle: Bundle?) {
         super.onCreate(icicle)
         setupThemeStyle()
+        setupOverlayPicker("molecular_theme_font", OVERLAY_CATEGORY_FONT)
+        setupOverlayPicker("molecular_theme_icon_shape", OVERLAY_CATEGORY_ICON_SHAPE)
     }
 
     private fun setupThemeStyle() {
@@ -69,8 +74,85 @@ class ThemesFragment : MolecularBaseFragment() {
         }
     }
 
+    private fun setupOverlayPicker(prefKey: String, category: String) {
+        val pref = findPreference<ListPreference>(prefKey) ?: return
+        val overlayManager = IOverlayManager.Stub.asInterface(
+            ServiceManager.getService(Context.OVERLAY_SERVICE)
+        ) ?: run {
+            pref.isVisible = false
+            return
+        }
+        val pm = requireContext().packageManager
+        val userId = UserHandle.myUserId()
+        val overlays = try {
+            @Suppress("UNCHECKED_CAST")
+            (overlayManager.getOverlayInfosForTarget("android", userId) as List<OverlayInfo>)
+                .filter { it.category == category }
+        } catch (_: Exception) {
+            emptyList()
+        }
+        if (overlays.isEmpty()) {
+            pref.isVisible = false
+            return
+        }
+
+        val defaultLabel = getString(R.string.molecular_theme_overlay_default)
+        val labeled = overlays.map { info ->
+            val label = try {
+                pm.getApplicationInfo(info.packageName, 0).loadLabel(pm).toString()
+            } catch (_: Exception) {
+                info.packageName
+            }
+            label to info
+        }.sortedBy { it.first.lowercase() }
+
+        val entries = ArrayList<CharSequence>(labeled.size + 1)
+        val values = ArrayList<CharSequence>(labeled.size + 1)
+        entries.add(defaultLabel)
+        values.add(OVERLAY_DEFAULT)
+
+        var activePkg = OVERLAY_DEFAULT
+        var activeLabel: CharSequence = defaultLabel
+        for ((label, info) in labeled) {
+            entries.add(label)
+            values.add(info.packageName)
+            if (info.isEnabled) {
+                activePkg = info.packageName
+                activeLabel = label
+            }
+        }
+
+        pref.entries = entries.toTypedArray()
+        pref.entryValues = values.toTypedArray()
+        pref.value = activePkg
+        pref.summary = activeLabel
+
+        pref.setOnPreferenceChangeListener { _, newValue ->
+            val selectedPkg = newValue as String
+            try {
+                if (selectedPkg == OVERLAY_DEFAULT) {
+                    for ((_, info) in labeled) {
+                        if (info.isEnabled) {
+                            overlayManager.setEnabled(info.packageName, false, userId)
+                        }
+                    }
+                } else {
+                    overlayManager.setEnabledExclusiveInCategory(selectedPkg, userId)
+                }
+                val idx = pref.findIndexOfValue(selectedPkg)
+                if (idx >= 0) pref.summary = pref.entries[idx]
+                true
+            } catch (_: Exception) {
+                false
+            }
+        }
+    }
+
     companion object {
         private const val THEME_STYLE_KEY = "android.theme.customization.theme_style"
+        private const val OVERLAY_CATEGORY_FONT = "android.theme.customization.font"
+        private const val OVERLAY_CATEGORY_ICON_SHAPE = "android.theme.customization.adaptive_icon_shape"
+        private const val OVERLAY_DEFAULT = "default"
     }
 }
 

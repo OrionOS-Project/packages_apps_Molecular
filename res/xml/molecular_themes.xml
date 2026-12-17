@@ -30,4 +30,17 @@
             android:entryValues="@array/monet_theme_style_values"
             android:defaultValue="TONAL_SPOT" />
     </PreferenceCategory>
+
+    <PreferenceCategory
+        android:key="molecular_themes_overlays_category"
+        android:title="@string/molecular_themes_overlays_category_title">
+
+        <ListPreference
+            android:key="molecular_theme_font"
+            android:title="@string/molecular_theme_font_title" />
+
+        <ListPreference
+            android:key="molecular_theme_icon_shape"
+            android:title="@string/molecular_theme_icon_shape_title" />
+    </PreferenceCategory>
 </PreferenceScreen>

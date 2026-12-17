@@ -57,6 +57,10 @@
     <string name="monet_theme_style_rainbow">Pelangi</string>
     <string name="monet_theme_style_fruit_salad">Fruit Salad</string>
     <string name="monet_theme_style_monochromatic">Monokrom</string>
+    <string name="molecular_themes_overlays_category_title">Tipografi &amp; bentuk</string>
+    <string name="molecular_theme_font_title">Font sistem</string>
+    <string name="molecular_theme_icon_shape_title">Bentuk ikon</string>
+    <string name="molecular_theme_overlay_default">Bawaan</string>
 
     <!-- Status bar -->
     <string name="molecular_statusbar_icons_category_title">Ikon</string>

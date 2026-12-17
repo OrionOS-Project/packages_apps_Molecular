@@ -6,9 +6,34 @@
 <PreferenceScreen xmlns:android="http://schemas.android.com/apk/res/android"
     android:title="@string/molecular_qs_title">
 
-    <Preference
-        android:key="molecular_qs_placeholder"
-        android:title="@string/molecular_coming_soon_title"
-        android:summary="@string/molecular_coming_soon_summary"
-        android:selectable="false" />
+    <PreferenceCategory
+        android:key="molecular_qs_brightness_category"
+        android:title="@string/molecular_qs_brightness_category_title">
+
+        <ListPreference
+            android:key="qs_show_brightness_slider"
+            android:title="@string/qs_show_brightness_slider_title"
+            android:entries="@array/qs_show_brightness_slider_entries"
+            android:entryValues="@array/qs_show_brightness_slider_values"
+            android:defaultValue="1" />
+
+        <ListPreference
+            android:key="qs_brightness_slider_position"
+            android:title="@string/qs_brightness_slider_position_title"
+            android:entries="@array/qs_brightness_slider_position_entries"
+            android:entryValues="@array/qs_brightness_slider_position_values"
+            android:defaultValue="0" />
+
+        <SwitchPreferenceCompat
+            android:key="qs_show_auto_brightness"
+            android:title="@string/qs_show_auto_brightness_title"
+            android:summary="@string/qs_show_auto_brightness_summary"
+            android:defaultValue="true" />
+
+        <com.orion.support.preferences.SystemSettingSwitchPreference
+            android:key="qs_brightness_slider_haptic"
+            android:title="@string/qs_brightness_slider_haptic_title"
+            android:summary="@string/qs_brightness_slider_haptic_summary"
+            android:defaultValue="false" />
+    </PreferenceCategory>
 </PreferenceScreen>

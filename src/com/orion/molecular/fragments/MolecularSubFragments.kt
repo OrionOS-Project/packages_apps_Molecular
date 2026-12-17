@@ -7,8 +7,13 @@ package com.orion.molecular.fragments
 
 import android.app.settings.SettingsEnums
 import android.content.Context
+import android.os.Bundle
+import android.os.UserHandle
+import androidx.preference.ListPreference
+import androidx.preference.SwitchPreferenceCompat
 import com.android.settings.R
 import com.android.settings.dashboard.DashboardFragment
+import lineageos.providers.LineageSettings
 
 abstract class MolecularBaseFragment : DashboardFragment() {
     override fun getMetricsCategory(): Int = SettingsEnums.SETTINGS_HOMEPAGE
@@ -29,6 +34,69 @@ class StatusBarFragment : MolecularBaseFragment() {
 class QuickSettingsFragment : MolecularBaseFragment() {
     override fun getLogTag(): String = "MolecularQuickSettings"
     override fun getPreferenceScreenResId(): Int = R.xml.molecular_qs
+
+    override fun onCreate(icicle: Bundle?) {
+        super.onCreate(icicle)
+        val resolver = requireContext().contentResolver
+
+        val showSlider = findPreference<ListPreference>("qs_show_brightness_slider")
+        val sliderPos = findPreference<ListPreference>("qs_brightness_slider_position")
+        val autoBrightness = findPreference<SwitchPreferenceCompat>("qs_show_auto_brightness")
+
+        val showValue = LineageSettings.Secure.getIntForUser(
+            resolver, LineageSettings.Secure.QS_SHOW_BRIGHTNESS_SLIDER, 1, UserHandle.USER_CURRENT
+        )
+        showSlider?.apply {
+            value = showValue.toString()
+            summary = entry
+            setOnPreferenceChangeListener { _, newValue ->
+                val intVal = (newValue as String).toInt()
+                LineageSettings.Secure.putIntForUser(
+                    resolver, LineageSettings.Secure.QS_SHOW_BRIGHTNESS_SLIDER,
+                    intVal, UserHandle.USER_CURRENT
+                )
+                val idx = findIndexOfValue(newValue)
+                if (idx >= 0) summary = entries[idx]
+                sliderPos?.isEnabled = intVal != 0
+                autoBrightness?.isEnabled = intVal != 0
+                true
+            }
+        }
+
+        val posValue = LineageSettings.Secure.getIntForUser(
+            resolver, LineageSettings.Secure.QS_BRIGHTNESS_SLIDER_POSITION, 0, UserHandle.USER_CURRENT
+        )
+        sliderPos?.apply {
+            value = posValue.toString()
+            summary = entry
+            isEnabled = showValue != 0
+            setOnPreferenceChangeListener { _, newValue ->
+                val intVal = (newValue as String).toInt()
+                LineageSettings.Secure.putIntForUser(
+                    resolver, LineageSettings.Secure.QS_BRIGHTNESS_SLIDER_POSITION,
+                    intVal, UserHandle.USER_CURRENT
+                )
+                val idx = findIndexOfValue(newValue)
+                if (idx >= 0) summary = entries[idx]
+                true
+            }
+        }
+
+        val autoValue = LineageSettings.Secure.getIntForUser(
+            resolver, LineageSettings.Secure.QS_SHOW_AUTO_BRIGHTNESS, 1, UserHandle.USER_CURRENT
+        ) != 0
+        autoBrightness?.apply {
+            isChecked = autoValue
+            isEnabled = showValue != 0
+            setOnPreferenceChangeListener { _, newValue ->
+                LineageSettings.Secure.putIntForUser(
+                    resolver, LineageSettings.Secure.QS_SHOW_AUTO_BRIGHTNESS,
+                    if (newValue as Boolean) 1 else 0, UserHandle.USER_CURRENT
+                )
+                true
+            }
+        }
+    }
 }
 
 class LockscreenFragment : MolecularBaseFragment() {

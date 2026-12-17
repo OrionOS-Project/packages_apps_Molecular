@@ -26,8 +26,8 @@
     <string name="molecular_notifications_title">Notifications</string>
     <string name="molecular_notifications_summary">Heads-up &amp; alerts</string>
 
-    <string name="molecular_buttons_title">Buttons</string>
-    <string name="molecular_buttons_summary">Navigation &amp; hardware keys</string>
+    <string name="molecular_buttons_title">Buttons &amp; gestures</string>
+    <string name="molecular_buttons_summary">Navigation, gestures &amp; keys</string>
 
     <string name="molecular_misc_title">Miscellaneous</string>
     <string name="molecular_misc_summary">Extra system tweaks</string>

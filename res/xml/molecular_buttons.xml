@@ -3,7 +3,9 @@
      SPDX-FileCopyrightText: 2026 The OrionOS Project
      SPDX-License-Identifier: Apache-2.0
 -->
-<PreferenceScreen xmlns:android="http://schemas.android.com/apk/res/android"
+<PreferenceScreen
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:settings="http://schemas.android.com/apk/res-auto"
     android:title="@string/molecular_buttons_title">
 
     <Preference
@@ -16,8 +18,9 @@
     </Preference>
 
     <Preference
-        android:key="molecular_buttons_placeholder"
-        android:title="@string/molecular_coming_soon_title"
-        android:summary="@string/molecular_coming_soon_summary"
-        android:selectable="false" />
+        android:key="molecular_gesture_settings"
+        android:title="@string/gesture_preference_title"
+        android:summary="@string/summary_placeholder"
+        android:fragment="com.android.settings.gestures.GestureSettings"
+        settings:controller="com.android.settings.gestures.GesturesSettingPreferenceController" />
 </PreferenceScreen>

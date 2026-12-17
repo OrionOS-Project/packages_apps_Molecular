@@ -23,8 +23,8 @@
     <string name="molecular_notifications_title">Notifikasi</string>
     <string name="molecular_notifications_summary">Heads-up &amp; peringatan</string>
 
-    <string name="molecular_buttons_title">Tombol</string>
-    <string name="molecular_buttons_summary">Navigasi &amp; tombol fisik</string>
+    <string name="molecular_buttons_title">Tombol &amp; gestur</string>
+    <string name="molecular_buttons_summary">Navigasi, gestur &amp; tombol</string>
 
     <string name="molecular_misc_title">Lainnya</string>
     <string name="molecular_misc_summary">Tweak sistem tambahan</string>
